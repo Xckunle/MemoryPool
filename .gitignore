@@ -1,0 +1,34 @@
+# Build outputs
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.tlog
+*.exe
+*.dll
+*.lib
+*.exp
+*.ilk
+*.log
+*.recipe
+*.user
+
+# VS Code
+.vs/
+.idea/
+.vscode/
+*.suo
+*.userosscache
+*.sln.docstates
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+build/
+
+# Misc
+*.swp
+*.tmp
